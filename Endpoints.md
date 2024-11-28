@@ -73,11 +73,12 @@ coveragePercentage | Long | Porcentaje total de cobertura de líneas en el archi
 <li><strong>500 - Internal Server Error</strong>: Error en el servidor al procesar la solicitud.</li>
 </ul>
 <h3>Ejemplo de Solicitud</h3>
-<pre><code class="language-bash">curl -X GET "http://localhost:8080/coverage/file/4568876"
+<pre><code class="language-bash">curl -X GET "http://localhost:8080/coverage/file?path=src/org/example/AppTest""
 </code></pre>
 <h4>Respuesta:</h4>
 <pre><code class="language-json">{
   "fileName": "File2.java",
+  "pathFile": "src/org/example/AppTest",
   "linesCode": 100,
   "methodCoverage": 60.00,
   "coveragePercentage": 80.00

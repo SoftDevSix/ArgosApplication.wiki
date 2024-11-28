@@ -21,6 +21,17 @@
 <p>actualCoverage: This is the actual coverage of the projec, obtained of the test coverage service</p>
 <p>projectStatus: This is the actual rating of the project obtained of the static analysis service</p>
 
+<h3>Respuestas</h3>
+<h4>200 OK</h4>
+<ul>
+<li><strong>Descripción</strong>: La solicitud fue exitosa y la respuesta contiene la información sobre la cobertura del proyecto.</li>
+<li><strong>Cuerpo de la Respuesta</strong>: Se devuelve un objeto JSON con los detalles de cobertura.</li>
+<h3>Errores Comunes</h3>
+<ul>
+<li><strong>404 - Not Found</strong>: El proyecto con el projectId proporcionado no existe.</li>
+<li><strong>500 - Internal Server Error</strong>: Error en el servidor al procesar la solicitud.</li>
+</ul>
+
 
 
 <h2>Get FIle Coverage</h2>

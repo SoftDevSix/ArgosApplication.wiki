@@ -27,12 +27,12 @@
 <h3>Descripción</h3>
 <p>Este endpoint devuelve información sobre la cobertura de un archivo, incluyendo el porcentaje de cobertura de las líneas de código y los métodos. </p>
 <h3>URL</h3>
-<pre><code>GET /coverage/file/{fileId}
+<pre><code>GET /coverage/file/{path}
 </code></pre>
 <h3>Parámetros</h3>
 <ul>
-<li><strong>fileId</strong> (Path Parameter):<br>
-El identificador único del archivo para el cual se desea obtener la información de cobertura (es el path del archivo). Este parámetro es obligatorio.</li>
+<li><strong>path</strong> (Query Parameter):<br>
+El path del archivo para el cual se desea obtener la información de cobertura. Este parámetro es obligatorio.</li>
 </ul>
 <h3>Respuesta</h3>
 <p>La respuesta será un objeto JSON que contiene la información sobre la cobertura del archivo.</p>
@@ -49,8 +49,8 @@ El identificador único del archivo para el cual se desea obtener la informació
 
 Campo | Tipo | Descripción
 -- | -- | --
-fileId | UUID | Identificador único del archivo. Es el path del archivo
 fileName | String | Nombre del archivo.
+pathFile | String | Path completo del archcivo.
 linesCode | Integer | Número total de líneas de código en el archivo.
 methodCoverage | Long | Porcentaje de cobertura de métodos en el archivo. Ejemplo: 60.00
 coveragePercentage | Long | Porcentaje total de cobertura de líneas en el archivo. Ejemplo: 80.00

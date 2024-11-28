@@ -1,0 +1,63 @@
+<h1>Documentación de API</h1>
+<h2>Endpoint: Obtener Cobertura de Archivo</h2>
+<h3>Descripción</h3>
+<p>Este endpoint devuelve información sobre la cobertura de un archivo, incluyendo el porcentaje de cobertura de las líneas de código y los métodos. El resultado se calcula en base a los datos de cobertura enviados, como las líneas cubiertas y no cubiertas por el código, así como la cobertura de cada método.</p>
+<h3>URL</h3>
+<pre><code>GET /coverage/file/{fileId}
+</code></pre>
+<h3>Parámetros</h3>
+<ul>
+<li><strong>fileId</strong> (Path Parameter):<br>
+El identificador único del archivo para el cual se desea obtener la información de cobertura. Este parámetro es obligatorio.</li>
+</ul>
+<h3>Respuesta</h3>
+<p>La respuesta será un objeto JSON que contiene la información sobre la cobertura del archivo.</p>
+<h4>Ejemplo de Respuesta Exitosa</h4>
+<pre><code class="language-json">{
+  "fileName": "File2.java",
+  "pathFile": "src/org/example/AppTest",
+  "linesCode": 100,
+  "methodCoverage": "60.00%",
+  "coveragePercentage": "80.00%"
+}
+</code></pre>
+<h4>Campos en la Respuesta</h4>
+
+Campo | Tipo | Descripción
+-- | -- | --
+fileId | UUID | Identificador único del archivo.
+fileName | String | Nombre del archivo.
+path | String | Ruta completa del archivo dentro del proyecto.
+linesCode | Integer | Número total de líneas de código en el archivo.
+methodCoverage | String | Porcentaje de cobertura de métodos en el archivo. Ejemplo: "60%"
+coveragePercentage | String | Porcentaje total de cobertura de líneas en el archivo. Ejemplo: "80%"
+
+
+<h3>Respuestas</h3>
+<h4>200 OK</h4>
+<ul>
+<li><strong>Descripción</strong>: La solicitud fue exitosa y la respuesta contiene la información sobre la cobertura del archivo.</li>
+<li><strong>Cuerpo de la Respuesta</strong>: Se devuelve un objeto JSON con los detalles de cobertura.</li>
+</ul>
+<h4>404 Not Found</h4>
+<ul>
+<li><strong>Descripción</strong>: Si no se encuentra un archivo con el <code inline="">fileId</code> proporcionado.</li>
+<li><strong>Cuerpo de la Respuesta</strong>: Un mensaje de error que describe el problema.</li>
+</ul>
+<h3>Errores Comunes</h3>
+<ul>
+<li><strong>404 - Not Found</strong>: El archivo con el <code inline="">fileId</code> proporcionado no existe.</li>
+<li><strong>500 - Internal Server Error</strong>: Error en el servidor al procesar la solicitud.</li>
+</ul>
+<h3>Ejemplo de Solicitud</h3>
+<pre><code class="language-bash">curl -X GET "http://localhost:8080/coverage/file/4568876"
+</code></pre>
+<h4>Respuesta:</h4>
+<pre><code class="language-json">{
+  "fileName": "File2.java",
+  "pathFile": "src/org/example/AppTest",
+  "linesCode": 100,
+  "methodCoverage": "60.00%",
+  "coveragePercentage": "80.00%"
+}
+</code></pre>

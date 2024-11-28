@@ -74,12 +74,12 @@ coveragePercentage | Long | Porcentaje total de cobertura de líneas en el archi
 </ul>
 <h4>404 Not Found</h4>
 <ul>
-<li><strong>Descripción</strong>: Si no se encuentra un archivo con el <code inline="">fileId</code> proporcionado.</li>
+<li><strong>Descripción</strong>: Si no se encuentra un archivo con el <code inline="">path</code> proporcionado.</li>
 <li><strong>Cuerpo de la Respuesta</strong>: Un mensaje de error que describe el problema.</li>
 </ul>
 <h3>Errores Comunes</h3>
 <ul>
-<li><strong>404 - Not Found</strong>: El archivo con el <code inline="">fileId</code> proporcionado no existe.</li>
+<li><strong>404 - Not Found</strong>: El archivo con el <code inline="">path</code> proporcionado no existe.</li>
 <li><strong>500 - Internal Server Error</strong>: Error en el servidor al procesar la solicitud.</li>
 </ul>
 <h3>Ejemplo de Solicitud</h3>

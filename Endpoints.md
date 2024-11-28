@@ -51,8 +51,8 @@ El path del archivo para el cual se desea obtener la información de cobertura. 
   "fileName": "File2.java",
   "pathFile": "src/org/example/AppTest",
   "linesCode": 100,
-  "methodCoverage": "60.00%",
-  "coveragePercentage": "80.00%"
+  "methodCoverage": 60.00,
+  "coveragePercentage": 80.00
 }
 </code></pre>
 <h4>Campos en la Respuesta</h4>

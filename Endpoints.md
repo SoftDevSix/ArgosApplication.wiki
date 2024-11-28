@@ -28,7 +28,7 @@
 <li><strong>Cuerpo de la Respuesta</strong>: Se devuelve un objeto JSON con los detalles de cobertura.</li>
 <ul>
 
-<h3>Errores Comunes</h3>
+<h4>Errores Comunes</h4>
 <ul>
 <li><strong>404 - Not Found</strong>: El proyecto con el projectId proporcionado no existe.</li>
 <li><strong>500 - Internal Server Error</strong>: Error en el servidor al procesar la solicitud.</li>

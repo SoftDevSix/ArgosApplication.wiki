@@ -27,6 +27,7 @@
 <li><strong>Descripción</strong>: La solicitud fue exitosa y la respuesta contiene la información sobre la cobertura del proyecto.</li>
 <li><strong>Cuerpo de la Respuesta</strong>: Se devuelve un objeto JSON con los detalles de cobertura.</li>
 <ul>
+
 <h3>Errores Comunes</h3>
 <ul>
 <li><strong>404 - Not Found</strong>: El proyecto con el projectId proporcionado no existe.</li>

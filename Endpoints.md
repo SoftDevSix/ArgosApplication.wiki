@@ -1,5 +1,28 @@
 <h1>Documentación de API</h1>
-<h2>Endpoint: Obtener Cobertura de Archivo</h2>
+<h2>Get Project Coverage</h2>
+<pre><code>GET /coverage/{projectId}</code></pre>
+/coverage/{project-id}
+<p>Returns the project Result of test coverage and static analysis.</p>
+<h3>Response</h3>
+<pre><code>
+{
+    projectId: asdrs,
+    projectStatus PASSED,
+    {
+        actualCoverage: 80.56
+    },
+    {
+        actualRatng: B
+    }
+}
+</code></pre>
+<p>projectStatus: This is the status of the project, it is defined with the actual results and the expected results</p>
+<p>actualCoverage: This is the actual coverage of the projec, obtained of the test coverage service</p>
+<p>projectStatus: This is the actual rating of the project obtained of the static analysis service</p>
+
+
+
+<h2>Get FIle Coverage</h2>
 <h3>Descripción</h3>
 <p>Este endpoint devuelve información sobre la cobertura de un archivo, incluyendo el porcentaje de cobertura de las líneas de código y los métodos. </p>
 <h3>URL</h3>

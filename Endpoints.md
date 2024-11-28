@@ -6,12 +6,12 @@
 <h3>Response</h3>
 <pre><code>
 {
-    projectStatus PASSED,
+    "projectStatus": PASSED,
     {
-        actualCoverage: 80.56
+        "actualCoverage": 80.56
     },
     {
-        actualRatng: B
+        "actualRatng": "B"
     }
 }
 </code></pre>
@@ -30,7 +30,7 @@
 <h3>Parámetros</h3>
 <ul>
 <li><strong>fileId</strong> (Path Parameter):<br>
-El identificador único del archivo para el cual se desea obtener la información de cobertura. Este parámetro es obligatorio.</li>
+El identificador único del archivo para el cual se desea obtener la información de cobertura (es el path del archivo). Este parámetro es obligatorio.</li>
 </ul>
 <h3>Respuesta</h3>
 <p>La respuesta será un objeto JSON que contiene la información sobre la cobertura del archivo.</p>
@@ -47,12 +47,11 @@ El identificador único del archivo para el cual se desea obtener la informació
 
 Campo | Tipo | Descripción
 -- | -- | --
-fileId | UUID | Identificador único del archivo.
+fileId | UUID | Identificador único del archivo. Es el path del archivo
 fileName | String | Nombre del archivo.
-path | String | Ruta completa del archivo dentro del proyecto.
 linesCode | Integer | Número total de líneas de código en el archivo.
-methodCoverage | String | Porcentaje de cobertura de métodos en el archivo. Ejemplo: "60%"
-coveragePercentage | String | Porcentaje total de cobertura de líneas en el archivo. Ejemplo: "80%"
+methodCoverage | Long | Porcentaje de cobertura de métodos en el archivo. Ejemplo: 60.00
+coveragePercentage | Long | Porcentaje total de cobertura de líneas en el archivo. Ejemplo: 80.00
 
 
 <h3>Respuestas</h3>
@@ -77,10 +76,9 @@ coveragePercentage | String | Porcentaje total de cobertura de líneas en el arc
 <h4>Respuesta:</h4>
 <pre><code class="language-json">{
   "fileName": "File2.java",
-  "pathFile": "src/org/example/AppTest",
   "linesCode": 100,
-  "methodCoverage": "60.00%",
-  "coveragePercentage": "80.00%"
+  "methodCoverage": 60.00,
+  "coveragePercentage": 80.00
 }
 </code></pre>
   <h2>Parámetros</h2>

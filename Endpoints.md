@@ -1,7 +1,7 @@
 <h1>Documentación de API</h1>
 <h2>Endpoint: Obtener Cobertura de Archivo</h2>
 <h3>Descripción</h3>
-<p>Este endpoint devuelve información sobre la cobertura de un archivo, incluyendo el porcentaje de cobertura de las líneas de código y los métodos. El resultado se calcula en base a los datos de cobertura enviados, como las líneas cubiertas y no cubiertas por el código, así como la cobertura de cada método.</p>
+<p>Este endpoint devuelve información sobre la cobertura de un archivo, incluyendo el porcentaje de cobertura de las líneas de código y los métodos. </p>
 <h3>URL</h3>
 <pre><code>GET /coverage/file/{fileId}
 </code></pre>
@@ -61,3 +61,31 @@ coveragePercentage | String | Porcentaje total de cobertura de líneas en el arc
   "coveragePercentage": "80.00%"
 }
 </code></pre>
+  <h2>Parámetros</h2>
+
+  <h3>projectCoverageEnabled (boolean)</h3>
+  <p>Define si la cobertura del proyecto está habilitada.</p>
+  <p><strong>Valor por defecto:</strong> true</p>
+
+  <h3>projectCoverageThreshold (integer)</h3>
+  <p>Umbral mínimo de cobertura para el proyecto. Si la cobertura calculada es menor que este valor, el proyecto se considerará fallido.</p>
+  <p><strong>Valor por defecto:</strong> 50 (es decir, 50% de cobertura mínima).</p>
+
+  <h3>codeRatingEnabled (boolean)</h3>
+  <p>Define si la calificación del código está habilitada.</p>
+  <p><strong>Valor por defecto:</strong> true</p>
+
+  <h3>codeRating (string)</h3>
+  <p>La calificación del código que debe alcanzarse.</p>
+  <p><strong>Valor por defecto:</strong> 'B' (calificación mínima requerida).</p>
+
+  <h3>Ejemplo de Configuración</h3>
+  <pre><code class="language-json">{
+  "rules": {
+    "projectCoverageEnabled": true,
+    "projectCoverageThreshold": 50,
+    "codeRatingEnabled": true,
+    "codeRating": "B"
+  }
+}
+  </code></pre>

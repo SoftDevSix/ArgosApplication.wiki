@@ -20,6 +20,24 @@
 <p>projectStatus: This is the status of the project, it is defined with the actual results and the expected results</p>
 <p>actualCoverage: This is the actual coverage of the projec, obtained of the test coverage service</p>
 <p>projectStatus: This is the actual rating of the project obtained of the static analysis service</p>
+
+
+<h3>Respuestas</h3>
+<h4>200 OK</h4>
+<ul>
+<li><strong>Descripción</strong>: La solicitud fue exitosa y la respuesta contiene la información sobre la cobertura del archivo.</li>
+<li><strong>Cuerpo de la Respuesta</strong>: Se devuelve un objeto JSON con los detalles de cobertura.</li>
+</ul>
+<h4>404 Not Found</h4>
+<ul>
+<li><strong>Descripción</strong>: Si no se encuentra un archivo con el <code inline="">fileId</code> proporcionado.</li>
+<li><strong>Cuerpo de la Respuesta</strong>: Un mensaje de error que describe el problema.</li>
+</ul>
+<h3>Errores Comunes</h3>
+<ul>
+<li><strong>404 - Not Found</strong>: El archivo con el <code inline="">fileId</code> proporcionado no existe.</li>
+<li><strong>500 - Internal Server Error</strong>: Error en el servidor al procesar la solicitud.</li>
+</ul>
 <h2>Get FIle Coverage</h2>
 <h3>Descripción</h3>
 <p>Este endpoint devuelve información sobre la cobertura de un archivo, incluyendo el porcentaje de cobertura de las líneas de código y los métodos. </p>

@@ -6,12 +6,14 @@
 <h3>Response</h3>
 <pre><code>
 {
-    "projectStatus": PASSED,
+    "projectStatus": "PASSED",
     {
-        "actualCoverage": 80.56
+        "actualCoverage": 80.56,
+        "requiredCoverage": 80.56
     },
     {
-        "actualRatng": "B"
+        "actualRating": "B",
+        "requiredCodeRating": "B"
     }
 }
 </code></pre>

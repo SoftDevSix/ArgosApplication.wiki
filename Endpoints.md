@@ -6,7 +6,6 @@
 <h3>Response</h3>
 <pre><code>
 {
-    projectId: asdrs,
     projectStatus PASSED,
     {
         actualCoverage: 80.56

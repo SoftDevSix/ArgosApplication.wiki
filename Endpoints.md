@@ -28,14 +28,6 @@
 <li><strong>Cuerpo de la Respuesta</strong>: Se devuelve un objeto JSON con los detalles de cobertura.</li>
 <ul>
 
-<h4>Errores Comunes</h4>
-<ul>
-<li><strong>404 - Not Found</strong>: El proyecto con el projectId proporcionado no existe.</li>
-<li><strong>500 - Internal Server Error</strong>: Error en el servidor al procesar la solicitud.</li>
-</ul>
-
-
-
 <h2>Get FIle Coverage</h2>
 <h3>Descripción</h3>
 <p>Este endpoint devuelve información sobre la cobertura de un archivo, incluyendo el porcentaje de cobertura de las líneas de código y los métodos. </p>

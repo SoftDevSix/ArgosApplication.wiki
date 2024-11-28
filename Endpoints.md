@@ -20,14 +20,12 @@
 <p>projectStatus: This is the status of the project, it is defined with the actual results and the expected results</p>
 <p>actualCoverage: This is the actual coverage of the projec, obtained of the test coverage service</p>
 <p>projectStatus: This is the actual rating of the project obtained of the static analysis service</p>
-
 <h3>Respuestas</h3>
 <h4>200 OK</h4>
 <ul>
 <li><strong>Descripción</strong>: La solicitud fue exitosa y la respuesta contiene la información sobre la cobertura del proyecto.</li>
 <li><strong>Cuerpo de la Respuesta</strong>: Se devuelve un objeto JSON con los detalles de cobertura.</li>
 <ul>
-
 <h2>Get FIle Coverage</h2>
 <h3>Descripción</h3>
 <p>Este endpoint devuelve información sobre la cobertura de un archivo, incluyendo el porcentaje de cobertura de las líneas de código y los métodos. </p>

@@ -7,11 +7,11 @@
 <pre><code>
 {
     "projectStatus": "PASSED",
-    {
+    "coverage": {
         "actualCoverage": 80.56,
         "requiredCoverage": 80.56
     },
-    {
+    "rating": {
         "actualRating": "B",
         "requiredCodeRating": "B"
     }
@@ -37,7 +37,7 @@
 <h3>Descripción</h3>
 <p>Este endpoint devuelve información sobre la cobertura de un archivo, incluyendo el porcentaje de cobertura de las líneas de código y los métodos. </p>
 <h3>URL</h3>
-<pre><code>GET /coverage/file/{path}
+<pre><code>GET /coverage/file?path={path}
 </code></pre>
 <h3>Parámetros</h3>
 <ul>

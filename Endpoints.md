@@ -1,6 +1,6 @@
 <h1>Documentación de API</h1>
 <h2>Get Project Coverage</h2>
-<pre><code>GET /coverage/{projectId}</code></pre>
+<pre><code>GET /coverage/project/{projectId}</code></pre>
 /coverage/{project-id}
 <p>Returns the project Result of test coverage and static analysis.</p>
 <h3>Response</h3>

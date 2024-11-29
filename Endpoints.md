@@ -46,15 +46,6 @@ El path del archivo para el cual se desea obtener la información de cobertura. 
 </ul>
 <h3>Respuesta</h3>
 <p>La respuesta será un objeto JSON que contiene la información sobre la cobertura del archivo.</p>
-<h4>Ejemplo de Respuesta Exitosa</h4>
-<pre><code class="language-json">{
-  "fileName": "File2.java",
-  "pathFile": "src/org/example/AppTest",
-  "linesCode": 100,
-  "methodCoverage": 60.00,
-  "coveragePercentage": 80.00
-}
-</code></pre>
 <h4>Campos en la Respuesta</h4>
 
 Campo | Tipo | Descripción
@@ -92,6 +83,7 @@ coveragePercentage | Long | Porcentaje total de cobertura de líneas en el archi
   "linesCode": 100,
   "methodCoverage": 60.00,
   "coveragePercentage": 80.00
+  "uncoveredLines": [40, 52, 64]
 }
 </code></pre>
   <h2>Parámetros</h2>

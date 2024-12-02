@@ -3,7 +3,7 @@
 <p>Este endpoint permite guardar las reglas de configuración relacionadas con la cobertura del proyecto y la calificación del código. Además, incluye información básica sobre el proyecto como el nombre y la descripción.</p>
 <hr>
 <h3><strong>URL</strong></h3>
-<p><strong>POST</strong> <code inline="">/project/rules</code></p>
+<p><strong>POST</strong> <code inline="">/project/{projectId}</code></p>
 <hr>
 <h3><strong>Parámetros del Body (JSON)</strong></h3>
 
@@ -19,7 +19,7 @@ minimumRating | String | Sí | Calificación mínima aceptada para el código (v
 
 <hr>
 <h3><strong>Ejemplo de Solicitud (Curl)</strong></h3>
-<pre><code class="language-bash">curl -X POST "http://localhost:8080/project/rules" \
+<pre><code class="language-bash">curl -X POST "http://localhost:8080/project/{projectId}" \
 -H "Content-Type: application/json" \
 -d '{
   "projectName": "My Awesome Project",

@@ -22,8 +22,8 @@ minimumRating | String | Sí | Calificación mínima aceptada para el código (v
 <pre><code class="language-bash">curl -X POST "http://localhost:8080/project/{projectId}" \
 -H "Content-Type: application/json" \
 -d '{
-  "projectName": "My Awesome Project",
-  "projectDescription": "Este proyecto utiliza SonarQube para asegurar calidad de código.",
+  "projectName": "Argos",
+  "projectDescription": "Este proyecto utiliza argos para asegurar calidad de código",
   "projectCoverage": true,
   "minimumCoverage": 80.5,
   "codeRating": true,

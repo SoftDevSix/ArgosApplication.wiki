@@ -33,6 +33,32 @@
 <li><strong>404 - Not Found</strong>: El proyecto con el projectId proporcionado no existe.</li>
 <li><strong>500 - Internal Server Error</strong>: Error en el servidor al procesar la solicitud.</li>
 </ul>
+<h2>Get Project Information</h2>
+<h3>Descripción</h3>
+<p>Este endpoint devuelve información detallada sobre un proyecto específico, incluyendo su nombre y descripción.</p>
+<h3>URL</h3>
+<pre><code>GET /coverage/project/description/{id}
+</code></pre>
+<h3>Parámetros</h3>
+<ul>
+<li><strong>id</strong> (Path Parameter):<br>
+El identificador único (UUID) del proyecto cuya información se desea obtener. Este parámetro es obligatorio.</li>
+</ul>
+<h3>Respuesta</h3>
+<p>La respuesta será un objeto JSON que contiene la información del proyecto.</p>
+<h4>Campos en la Respuesta</h4>
+
+Campo | Tipo | Descripción
+-- | -- | --
+projectName | String | Nombre del proyecto.
+projectDescription | String | Descripción detallada del proyecto.
+
+<h3>Ejemplo de Respuesta</h3>
+<pre><code>{
+  "projectName": "Argos",
+  "projectDescription": "This project uses Argos to ensure code quality"
+}
+</code></pre>
 <h2>Get FIle Coverage</h2>
 <h3>Descripción</h3>
 <p>Este endpoint devuelve información sobre la cobertura de un archivo, incluyendo el porcentaje de cobertura de las líneas de código y los métodos. </p>
